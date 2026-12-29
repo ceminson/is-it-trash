@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "is-it-trash"
+version = "0.1.0"
+description = "Is your GitHub repo trash? Zero-dependency pre-push auditor that catches broken SVGs, leaked secrets/PII, Ubuntu CI traps, fake zero-dep claims, and audits itself (100/100)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["github", "linter", "pre-push", "security", "ci", "svg", "audit", "claude-code", "antigravity", "zero-dependency"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+is-it-trash = "is_it_trash.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["is_it_trash*"]
