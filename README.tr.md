@@ -1,9 +1,9 @@
 # is-it-trash
 
 [![CI](https://github.com/ceminson/is-it-trash/actions/workflows/ci.yml/badge.svg)](https://github.com/ceminson/is-it-trash/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](pyproject.toml)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-11151C.svg)](is_it_trash/checks.py)
+[![License: MIT](https://img.shields.io/badge/License-MIT-B0180E.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-211B16.svg)](pyproject.toml)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-54473D.svg)](is_it_trash/checks.py)
 
 **`git push` oncesi repoyu denetleyen repo — ve CI'da kendi kendini `100/100` denetler.**
 
@@ -18,7 +18,11 @@ Sifir harici bagimlilik (yalniz Python 3.9+ standart kutuphanesi). GitHub'a yayi
 [English README](README.md)
 
 <p align="center">
-  <img src="assets/demo-terminal.svg" alt="is-it-trash canli demo" width="880" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/demo-terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/demo-terminal.svg" />
+    <img src="assets/demo-terminal.svg" alt="is-it-trash canli demo" width="880" />
+  </picture>
 </p>
 
 ## Hizli Baslangic

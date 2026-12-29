@@ -1,9 +1,9 @@
 # is-it-trash
 
 [![CI](https://github.com/ceminson/is-it-trash/actions/workflows/ci.yml/badge.svg)](https://github.com/ceminson/is-it-trash/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](pyproject.toml)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-11151C.svg)](is_it_trash/checks.py)
+[![License: MIT](https://img.shields.io/badge/License-MIT-B0180E.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-211B16.svg)](pyproject.toml)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-54473D.svg)](is_it_trash/checks.py)
 
 **A repo that audits repos before `git push` — and audits itself to `100/100` in CI.**
 
@@ -12,7 +12,11 @@ Zero external dependencies (Python 3.9+ stdlib only). Catches the embarrassing m
 [Turkce README](README.tr.md)
 
 <p align="center">
-  <img src="assets/demo-terminal.svg" alt="is-it-trash synthetic trash repo vs self-audit demo" width="880" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/demo-terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/demo-terminal.svg" />
+    <img src="assets/demo-terminal.svg" alt="is-it-trash synthetic trash repo vs self-audit demo" width="880" />
+  </picture>
 </p>
 
 ## 30-Second Quick Start (macOS, Windows, Linux)
